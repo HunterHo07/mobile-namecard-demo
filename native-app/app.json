@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "NameCard Mobile",
+    "slug": "namecard-native",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "scheme": "namecardmobile",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hunterho.namecardmobile"
+    },
+    "android": {
+      "package": "com.hunterho.namecardmobile",
+      "permissions": ["READ_CONTACTS", "WRITE_CONTACTS", "NFC"],
+      "adaptiveIcon": {
+        "backgroundColor": "#070a12"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
